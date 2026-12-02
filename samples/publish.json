@@ -1,0 +1,10 @@
+{
+  "joint": {
+    "change": {"change_id": "shared", "before": ["A", "A"], "target": ["B", "B"], "mode": "joint"},
+    "notice": {"notice_id": "same-shared", "change_id": "shared", "text_id": "same", "revision": "r1", "applies_to": [["A", "A"], ["B", "B"]]}
+  },
+  "independent": {
+    "change": {"change_id": "independent", "before": ["A", "A"], "target": ["B", "B"], "mode": "independent"},
+    "notice": {"notice_id": "same-independent", "change_id": "independent", "text_id": "same", "revision": "r1", "applies_to": [["A", "A"], ["B", "B"]]}
+  }
+}

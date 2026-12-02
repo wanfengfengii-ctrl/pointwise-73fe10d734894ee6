@@ -1,0 +1,4 @@
+{
+  "shift_id": "closing",
+  "change_ids": ["regular", "reset", "shared", "independent"]
+}

@@ -1,0 +1,8 @@
+{
+  "scenes": [
+    {"scene_id": "A", "name": "地球岩层", "rooms": ["jia", "yi"]},
+    {"scene_id": "B", "name": "火星地貌", "rooms": ["jia", "yi"]}
+  ],
+  "texts": [{"text_id": "same", "revision": "r1", "body": "两厅同场。"}],
+  "current": {"jia": "A", "yi": "A"}
+}

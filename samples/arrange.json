@@ -1,0 +1,13 @@
+{
+  "register": {
+    "scenes": [
+      {"scene_id": "A", "name": "地球岩层", "rooms": ["jia", "yi"]},
+      {"scene_id": "B", "name": "火星地貌", "rooms": ["jia", "yi"]}
+    ],
+    "texts": [{"text_id": "same", "revision": "r1", "body": "两厅同场。"}]
+  },
+  "changes": [
+    {"change_id": "regular", "before": ["A", "A"], "target": ["B", "B"], "mode": "joint"},
+    {"change_id": "reset", "before": ["B", "B"], "target": ["A", "A"], "mode": "joint"}
+  ]
+}
